@@ -1,230 +1,74 @@
-<div align="center">
+# Emeka Manuel
 
-<!-- Dynamic greeting banner -->
+**Senior full-stack engineer. I build financial, legal and on-chain products that people can check, not just trust.**
 
-<br/>
+Six years shipping production software in fintech, proptech, legal-tech and Web3. I work mostly in TypeScript, React and Next.js, with Solidity and Rust (Anchor) for the on-chain parts. My recent work puts the evidence first: every number re-runnable, and every claim linked to a transaction, a test or a file.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-marrnueldev.netlify.app-6366f1?style=for-the-badge&logo=netlify&logoColor=white)](https://marrnueldev.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-onyewuchiemeka-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/onyewuchiemeka)
-[![Email](https://img.shields.io/badge/Email-emekamanuel.work%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emekamanuel.work@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-emekamanuel-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/emekamanuel)
-[![NPM](https://img.shields.io/badge/NPM-sentinelx404-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/sentinelx404)
-
-<br/>
-
-</div>
+[Portfolio](https://marrnueldev.netlify.app) · [LinkedIn](https://linkedin.com/in/onyewuchiemeka) · [Email](mailto:emekamanuel.work@gmail.com) · [npm](https://www.npmjs.com/package/sentinelx404)
 
 ---
 
-## 👋 About Me
+## Recent work
 
-I'm a **Senior Fullstack Engineer** with **6+ years of experience** architecting high-impact web applications in fintech, proptech, legal-tech, and Web3. I specialize in **React**, **TypeScript**, and **Next.js** — building performant, scalable frontends that serve real users at real scale.
+Built from November to December 2026. Each project is live, and its README says exactly what is real and what is not.
 
-- 🏦 **$200M+** in transactions processed annually across fintech products I've engineered
-- 👥 **20,000+** active users across production applications I've shipped
-- 📦 Creator of **[sentinelx404](https://www.npmjs.com/package/sentinelx404)** — 1,000+ NPM downloads
-- 🌍 Trusted by **Union Bank, Unity Bank, FCMB, Mobil, Dominos, Nipco**, and more
-- ✍️ Technical writer on **Hashnode** & **Medium** covering advanced frontend and blockchain topics
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white)
-![React Query](https://img.shields.io/badge/React_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-000000?style=flat-square&logo=react&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
-![Shadcn/UI](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
-
-### Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat-square&logo=Prisma&logoColor=white)
-
-### Blockchain & Web3
-![Solana](https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=flat-square&logo=web3dotjs&logoColor=white)
-![Anchor](https://img.shields.io/badge/Anchor-9945FF?style=flat-square&logo=solana&logoColor=white)
-
-### DevOps & Tooling
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
----
-
-## 💼 Professional Experience
-
-### ⚖️ Sque — *Senior Frontend Engineer* `Apr 2025 – Present`
-> San Francisco, USA *(Remote)*
-
-- Built features for an enterprise **legal workflow SaaS** (Next.js 15/16, React 19, TypeScript) in a Turborepo + pnpm monorepo
-- Applied **Feature-Sliced Design** across billing, cases, clients, invoices, workflows, and mission control UI
-- Maintained and scaled shared internal packages: `@sque/api-client`, `@sque/auth`, `@sque/ui`, `@sque/ai-toolkit-editor`
-- Delivered a dual-app (V1 + V2) rollout with Vercel rewrite patterns and full CI/CD quality gates (Snyk, SonarCloud)
-
----
-
-### 🏢 GlobalPay — *Senior Frontend Engineer* `Apr 2024 – April 2026`
-> Lagos, NG
-
-- Delivered **3 finance management web apps** (Next.js, React, TypeScript) serving **20,000+ active users** and processing **$200M+ in annual transactions**
-- Architected a **payment gateway** with end-to-end encryption, multi-method support, and real-time webhook integration
-- Reduced system downtime by **30%** via comprehensive error boundary implementation
-- Enhanced codebase maintainability by **50%** through SOLID-aligned modular TypeScript architecture
-- Integrated REST APIs with Axios interceptors across a **microservices architecture**
-
----
-
-### 🍽️ PrepNourish — *Founding Fullstack Engineer* `May 2023 – Nov 2024`
-> Lagos, NG
-
-- Architected end-to-end customer experience for a meal-plan startup using **React, Next.js, and Node.js**
-- Built a scalable food catalogue handling **130+ meal options** with advanced filtering (MongoDB, Express.js)
-- Boosted customer retention by **22%** and reduced load times by **45%** through performance optimizations
-
----
-
-### 🏠 Venco *([$1.5M raised])* — *Senior Frontend Engineer (Web & Mobile)* `Nov 2022 – Apr 2023`
-> Lagos, NG
-
-- Acquired **20+ users in 2 months** by delivering a property rental platform MVP in **30 days** (React, TypeScript, Tailwind)
-- Improved user retention **35%** by reducing mobile load time from **3.2s → 1.8s** using React Native optimization
-
----
-
-### 🎮 PlayLabs — *Senior Frontend Engineer* `Jan 2022 – Apr 2022`
-> Lagos, NG
-
-- Boosted operator efficiency **40%** by building **2 Next.js gaming dashboards** with real-time analytics & revenue tracking
-- Cut API failures by **75%** using React Query and Axios interceptors
-- Accelerated release cycles **40%** by leading CI/CD pipeline adoption and code review culture
-
----
-
-### 🎓 NorthFund — *Fullstack Engineer (Web)* `May 2024 – Oct 2024`
-> Lagos, NG
-
-- Processed **700,000 NGN** in student funding within 3 months on a **Solana-based** decentralized education platform
-- Secured a **$3,000 development grant** through a technical proposal
-- Increased user engagement **40%** through intuitive React/TypeScript campaign dashboards
-
----
-
-### 🚚 TruckDispatch — *Fullstack Developer* `May 2020 – Dec 2021`
-> Lagos, NG
-
-- Launched logistics platform gaining **30+ users in week one** (React, Next.js, Redux, Node.js/Express, MongoDB)
-- Reduced initial load time **60%** through code splitting, lazy loading, and bundle optimization
-
----
-
-## 🌐 Open Source Contributions
-
-| Project | Role | Period | Impact |
+| Project | What it is | Stack | Status |
 |---|---|---|---|
-| **Solana Foundation** | Technical Contributor | Aug – Nov 2024 | Enhanced dApp toolkit docs; reduced onboarding time **40%** with Web3.js + React examples |
-| **GoodDollar Protocol** | Technical Contributor | Apr – Sep 2025 | **5 merged PRs** improving UI/UX, wallet integration, and donation flow transparency |
+| [**Cada Caso**](https://github.com/EmekaManuel/cada-caso) | Nigerian legal rules compiled into logic circuits. Anyone can get an answer for free and re-check every case of a rule against its signed document. | TypeScript, Solidity, Foundry, TapeOut | [X Layer mainnet](https://1-2-426.tapekit.org/): 21 lawyer-reviewed rules, app served from chain |
+| [**TapeBounty**](https://github.com/EmekaManuel/tapebounty) | A bounty marketplace for circuit design. The chain checks every submission on every input and pays the smallest correct circuit automatically. | TypeScript, Solidity | [X Layer mainnet](https://tapebounty.vercel.app), real OKB in escrow |
+| [**No Wick**](https://github.com/EmekaManuel/nowick) | Margin calls for Jupiter Perps: replay a liquidation, get a Telegram warning before the next one, add collateral from your own wallet. | TypeScript, Solana | [Solana mainnet](https://nowick.vercel.app), small real amounts |
+| [**Tailwatch**](https://github.com/EmekaManuel/chain-health-radar) | An early-warning radar for Solana ecosystem segments, built on CoinGecko data, with each reading fingerprinted on Solana. | JavaScript, Solana | [Live data](https://tailwatch.io), proofs on devnet |
+| [**Nims**](https://github.com/EmekaManuel/nims) | A market town run by eleven AI merchants with their own NEAR accounts. The model steers and code sets the limits. | TypeScript, NEAR, NEP-245 | [Playable](https://nims-app.up.railway.app) on NEAR testnet |
+| [**NearQuery**](https://github.com/EmekaManuel/nearquery) | A re-runnable investment thesis on NEAR Intents. Every figure is computed by committed SQL from mainnet logs. | Python, SQL | [Dashboard](https://emekamanuel.github.io/nearquery/), refreshed by CI |
+| [**Livery**](https://github.com/EmekaManuel/livery) | A gate for x402 APIs. It holds AI agents to their owner's spending limits and lets the owner recall them. | TypeScript, Concordium | Concordium testnet |
+
+Earlier: **EVLite** (AI-assisted EV charging finder), **NoirOTC** (escrow-based OTC swaps on Solana, Anchor), **Console-None** (VS Code extension), [**sentinelx404**](https://www.npmjs.com/package/sentinelx404) (npm package, 1,000+ downloads).
 
 ---
 
-## 🚀 Featured Projects
+## Experience
 
-### ⚡ EVLite — *AI-Powered EV Charging Solution*
-> Full-stack AI application for locating EV charging stations with smart recommendations
+**Sque**, Senior Frontend Engineer · Apr 2025 – present · San Francisco (remote)
+Enterprise legal-workflow SaaS on Next.js 15/16, React 19 and TypeScript, in a Turborepo monorepo. I own features across billing, cases, clients, invoices and workflows, and maintain the shared packages (`api-client`, `auth`, `ui`, `ai-toolkit-editor`). I also delivered the side-by-side V1/V2 rollout behind Snyk and SonarCloud quality gates.
 
-**Stack:** React 19 · TypeScript · Vite · Tailwind CSS · Radix UI · Zustand · React Query · Google Maps API · Node.js · Express · MongoDB · OpenAI APIs · JWT · Zod
+**GlobalPay**, Senior Frontend Engineer · Apr 2024 – Apr 2026 · Lagos
+Three finance-management web apps serving 20,000+ active users and $200M+ in annual transactions. I designed the payment gateway front end: encrypted flows, multiple payment methods and real-time webhooks. Error boundaries across the apps cut downtime by 30%.
 
-- Real-time station mapping, charging analytics, and AI-driven recommendations
-- Vehicle recognition powered by OpenAI with bulk station upload (XLSX processing)
+**NorthFund**, Full-stack Engineer · May 2024 – Oct 2024 · Lagos
+A Solana-based education funding platform that raised ₦700,000 for students in three months. I wrote the technical proposal that won a $3,000 development grant.
 
----
+**PrepNourish**, Founding Full-stack Engineer · May 2023 – Nov 2024 · Lagos
+Built the whole customer experience for a meal-plan startup (React, Next.js, Node.js, MongoDB). Performance work cut load times by 45%, and customer retention rose 22%.
 
-### 🪙 NoirOTC — *Decentralized Solana OTC Trading Platform*
-> Trustless P2P token swaps via escrow-based smart contracts on Solana
+**Venco** ($1.5M raised), Senior Frontend Engineer, web and mobile · Nov 2022 – Apr 2023 · Lagos
+Shipped the property-rental MVP in 30 days and took mobile load time from 3.2 s to 1.8 s.
 
-**Stack:** Rust (Anchor) · TypeScript · Next.js · React Query · React Hook Form · Zod · Solana Web3.js · Anchor SPL · Gill SDK · Tailwind CSS · shadcn/ui · Biome
+**PlayLabs**, Senior Frontend Engineer · Jan 2022 – Apr 2022 · Lagos
+Two real-time gaming operator dashboards in Next.js. Moving data fetching to React Query with retrying interceptors cut API failures by 75%.
 
-- Implemented on-chain escrow contract instructions with PDA-based security
-- Performed security reviews, UX enhancements, and system reliability optimizations
+**TruckDispatch**, Full-stack Developer · May 2020 – Dec 2021 · Lagos
+A logistics platform (React, Next.js, Node.js, MongoDB). Code splitting and lazy loading cut initial load time by 60%.
 
----
+### Open source
 
-### 🛠️ Console-None — *VS Code Extension*
-> Production-grade extension that detects and removes console statements with granular controls
-
-**Stack:** TypeScript · Node.js · VS Code Extension API · Advanced Regex Engine
-
-- Detects **13+ console methods** including multi-line patterns
-- Secure storage, TypeScript type-safe architecture, and configurable removal controls
+- **GoodDollar Protocol** (Apr – Sep 2025): five merged PRs across wallet integration, UI and donation-flow transparency.
+- **Solana Foundation** (Aug – Nov 2024): dApp toolkit documentation and React + Web3.js examples.
 
 ---
 
-### 📦 sentinelx404 — *NPM Package*
-> Published utility package with **1,000+ downloads**
+## Stack
 
-[![npm](https://img.shields.io/npm/dm/sentinelx404?style=flat-square&label=Monthly%20Downloads&color=CB3837)](https://www.npmjs.com/package/sentinelx404)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=emekamanuel&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emekamanuel&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=emekamanuel&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
-</div>
+**Frontend:** TypeScript, React, Next.js, React Query, Zustand, Redux, Tailwind, shadcn/ui, Zod
+**Backend:** Node.js, Express, MongoDB, Prisma, Firebase, Python
+**On-chain:** Solidity and Foundry (EVM, X Layer), Rust and Anchor (Solana), NEAR, viem, web3.js
+**Tooling:** Docker, GitHub Actions, Vite, Vercel, Turborepo, Puppeteer
 
 ---
 
-## 🎓 Education
+## Education
 
-| Degree | Institution | Period |
-|---|---|---|
-| **BSc. Computer Science** | University of Nigeria, Nsukka | 2019 – 2024 |
-| **High School Education** | King's College, Lagos | 2013 – 2019 |
+BSc Computer Science, University of Nigeria, Nsukka (2019 – 2024)
 
 ---
 
-## ✍️ Publications & Community
-
-- 📝 **Technical Writing** — Published on [Hashnode](https://hashnode.com) and [Medium](https://medium.com) covering advanced frontend engineering and blockchain development
-- 💬 **Community Engagement** — Active contributor sharing insights on modern React patterns, TypeScript architecture, and Web3 development
-
----
-
-<div align="center">
-
-### 📫 Let's Build Something Great Together
-
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_Site-6366f1?style=for-the-badge)](https://marrnueldev.netlify.app)
-[![Email](https://img.shields.io/badge/📧_Email-Get_In_Touch-EA4335?style=for-the-badge)](mailto:emekamanuel.work@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Connect-0077B5?style=for-the-badge)](https://linkedin.com/in/onyewuchiemeka)
-
-<br/>
-
-*Open to Senior Frontend / Fullstack roles in fintech, legal-tech, and scalable SaaS — remote or Lagos-based.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:0f172a&height=100&section=footer" width="100%"/>
-
-</div>
+Open to senior frontend and full-stack roles in fintech, legal-tech and on-chain products, remote or Lagos-based. [emekamanuel.work@gmail.com](mailto:emekamanuel.work@gmail.com)
