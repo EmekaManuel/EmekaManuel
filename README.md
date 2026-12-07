@@ -4,7 +4,7 @@
 
 Six years shipping production software in fintech, proptech, legal-tech and Web3. I work mostly in TypeScript, React and Next.js, with Solidity and Rust (Anchor) for the on-chain parts. My recent work puts the evidence first: every number re-runnable, and every claim linked to a transaction, a test or a file.
 
-[Portfolio](https://marrnueldev.netlify.app) · [LinkedIn](https://linkedin.com/in/onyewuchiemeka) · [Email](mailto:emekamanuel.work@gmail.com) · [npm](https://www.npmjs.com/package/sentinelx404)
+[LinkedIn](https://linkedin.com/in/onyewuchiemeka) · [Email](mailto:emekamanuel.work@gmail.com) · [npm](https://www.npmjs.com/package/sentinelx404)
 
 ---
 
